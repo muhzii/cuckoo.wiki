@@ -1,6 +1,6 @@
-## A walk-through on how to use Cuckoo for Android analysis..
+## A walk-through on how to use Cuckoo for Android analysis
 
-In order to run the analysis on Android virtual devices we are going to need:
+In order to run the analysis on Android virtual devices you are going to need:
 
 1- A Linux machine host.
 
@@ -10,7 +10,7 @@ In order to run the analysis on Android virtual devices we are going to need:
 
 4- Preparing the device for analysis.
 
-## Installing the Android SDK..
+## Installing the Android SDK
 As mentioned above, it's recommended to grab the latest Android Studio from the official page.
 
 We rely on using a new version of AOSP's emulator, so make sure you are not running an outdated version.
@@ -18,23 +18,27 @@ We rely on using a new version of AOSP's emulator, so make sure you are not runn
 To download & install the latest Android studio for Linux, head over to: https://developer.android.com/studio
 and follow the installation instructions. The Android SDK folder where you installed the stuff, should be at `Android/Sdk`.
 
-## Creating an Android virtual device.
+## Creating Android virtual devices
 We support Android SDK versions >= 5.0 (both arm and x86) which go along with our dependencies, newer versions have better support overall.
 
-You may have good luck downloading any image from Android Studio's AVD manager with proper version and create a new emulator instance from there.
+You may have good luck downloading images (with proper version) that are suitable for your use-cas from the Android Studio's AVD manager and then create an emulator instance from there.
 
-## Preparing the device for analysis
-After creating the emulator instance you need to start it (either from Android studio GUI or via command line: `emulator @<label>`).
+## Preparing an Android virtual device for analysis
+After creating the emulator instance, it needs to be prepared for analysis by cuckoo. During this step you will need:
 
-Once you have got the Android emulator up and running, you need to run the following commands:
+1- The Android emulator up and running (either start it from Android studio GUI or via command line: `emulator @<label>`).
+
+2- The adb binary which is installed along with the Android SDK (you may find at: `<sdk_path>/platform-tools/adb`) needs to be on your `$PATH`.
+
+Once you have got that set-up, you can run the following commands:
 ```
 wget https://raw.githubusercontent.com/muhzii/cuckoo/master/stuff/android/init_avd.sh
 chmod +x init_avd.sh
 ./init_avd.sh <cwd_path>
 ```
-Where `<cwd_path>` is the path to your cuckoo working directory.
+Where `<cwd_path>` is the path to your cuckoo working directory (Make sure it is initialized).
 
-At this point you have initialized the device with all the files it needs, started the cuckoo agent, and saved a snapshot of the device state; which will later be used during the analysis.
+At this point you have: initialized the device with all the files it needs, started the cuckoo agent, and stored a snapshot of the device state (which will later be used during the analysis).
 
 Now, you can go ahead and close the emulator :)
 
@@ -74,13 +78,11 @@ osprofile =
 
 And that's it, you are all set! :)
 
-*NOTE:* other settings which have default values should not be modified, unless you are aiming at a customized setup for the analysis.
-
 ## Running the analysis
+You are now ready to launch your Android cuckoo instance with `cuckoo -d`
 
-Now you can install cuckoo in whatever mode you wish to use and run:
+After that, from another terminal do: 
 ```
-cuckoo -d
+cuckoo submit <path_to_apk>
 ```
-
-Then from another terminal instance do: `cuckoo submit <path_to_apk>`, to submit an APK file for analysis.
+To submit an APK file for analysis.
