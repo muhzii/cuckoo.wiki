@@ -2,13 +2,13 @@
 
 In order to run the analysis on Android virtual devices you are going to need:
 
-1- A Linux machine host.
+1- A Linux host machine.
 
 2- The Android SDK, preferably the latest Android Studio from google.
 
 3- An Android emulator device (see specs below).
 
-4- Preparing the device for analysis.
+4- To prepare the device for analysis.
 
 ## Installing the Android SDK
 As mentioned above, it is recommended to grab the latest Android Studio from the official page, we rely on a more recent version of AOSP's emulator, so make sure you are not running an outdated version.
@@ -66,7 +66,7 @@ machines = cuckoo1
 label = Nexus_5X_API_27
 platform = android
 ip = 127.0.0.1
-# The default snapshot created at the emulator initialization step.
+# The default snapshot created in the emulator initialization step.
 snapshot = cuckoo_snapshot
 # The host port as seen by the emulator, this is by design from AOSP.
 resultserver_ip = 10.0.2.2
