@@ -11,9 +11,7 @@ In order to run the analysis on Android virtual devices you are going to need:
 4- Preparing the device for analysis.
 
 ## Installing the Android SDK
-As mentioned above, it's recommended to grab the latest Android Studio from the official page.
-
-We rely on using a new version of AOSP's emulator, so make sure you are not running an outdated version.
+As mentioned above, it is recommended to grab the latest Android Studio from the official page, we rely on a more recent version of AOSP's emulator, so make sure you are not running an outdated version.
 
 To download & install the latest Android studio for Linux, head over to: https://developer.android.com/studio
 and follow the installation instructions. The Android SDK folder where you installed the stuff, should be at `Android/Sdk`.
