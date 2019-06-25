@@ -14,17 +14,17 @@ In order to run the analysis on Android virtual devices you are going to need:
 As mentioned above, it is recommended to grab the latest Android Studio from the official page, we rely on a more recent version of AOSP's emulator, so make sure you are not running an outdated version.
 
 To download & install the latest Android studio for Linux, head over to: https://developer.android.com/studio
-and follow the installation instructions. The Android SDK folder where you installed the stuff, should be at `Android/Sdk`.
+and follow the installation instructions. The Android SDK folder where you installed your stuff, should be at `Android/Sdk`.
 
 ## Creating Android virtual devices
 We support Android SDK versions >= 5.0 (both arm and x86) which go along with our dependencies, newer versions have better support overall.
 
-You may have good luck downloading images (with proper version) that are suitable for your use-cas from the Android Studio's AVD manager and then create an emulator instance from there.
+Pick a virtual image from the Android Studio's AVD manager that is suitable for your use-case (with proper SDK version) to download, then create an emulator instance from that image.
 
 ## Preparing an Android virtual device for analysis
-After creating the emulator instance, it needs to be prepared for analysis by cuckoo. During this step you will need:
+After creating the emulator instance, it would need to be prepared before using it for analysis. During this step you will need:
 
-1- The Android emulator up and running (either start it from Android studio GUI or via command line: `emulator @<label>`).
+1- The Android emulator up and running (start it either from Android studio GUI or via command line: `emulator @<label>`).
 
 2- The adb binary which is installed along with the Android SDK (you may find at: `<sdk_path>/platform-tools/adb`) needs to be on your `$PATH`.
 
