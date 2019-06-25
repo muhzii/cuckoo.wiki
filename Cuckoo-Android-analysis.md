@@ -19,9 +19,9 @@ To download & install the latest Android studio for Linux, head over to: https:/
 and follow the installation instructions. The Android SDK folder where you installed the stuff, should be at `Android/Sdk`.
 
 ## Creating an Android virtual device.
-We support Android versions >= 5.0 for both arm and x86 to install our dependencies, newer versions have better support overall. 
+We support Android SDK versions >= 5.0 (both arm and x86) which go along with our dependencies, newer versions have better support overall.
 
-You may have good luck downloading any image from the AVD manager of Android studio (whatever suits your needs) with proper version and create a new emulator instance from there.
+You may have good luck downloading any image from Android Studio's AVD manager with proper version and create a new emulator instance from there.
 
 ## Preparing the device for analysis
 After creating the emulator instance you need to start it (either from Android studio GUI or via command line: `emulator @<label>`).
