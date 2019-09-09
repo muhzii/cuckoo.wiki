@@ -13,9 +13,7 @@ To download & install the latest Android studio for Linux, head over to: https:/
 and follow the installation instructions. The Android SDK folder where you installed your stuff, should be at `Android/Sdk`.
 
 ## Creating a new Android virtual device for analysis
-The creation and preparation step of a virtual device for analysis is fully automated by an `init_avd` script.
-
-You can get it using:
+The creation and preparation step of a virtual device for analysis is fully automated by an `init_avd` script. You can get it using:
 ```
 wget https://raw.githubusercontent.com/muhzii/cuckoo/master/stuff/android/init_avd.py
 ```
