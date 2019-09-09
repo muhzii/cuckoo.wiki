@@ -17,7 +17,7 @@ The creation and preparation step of a virtual device for analysis is fully auto
 ```
 wget https://raw.githubusercontent.com/muhzii/cuckoo/master/stuff/android/init_avd.py
 ```
-This script needs to be run with superuser privileges, and needs to be given the paths for both the Android SDK and the cuckoo working directory e.g. on how to run it:
+This script needs to be run with superuser privileges, and needs to be given the paths for both the Android SDK and the cuckoo working directory. e.g. on how to run it:
 ```
 sudo ./init_avd.py ~/Android/Sdk ~/.cuckoo
 ``` 
